@@ -1,0 +1,133 @@
+ LinkedList<int> data = new LinkedList<int>();
+
+            data.AddLast(4);
+            data.AddLast(3);
+            data.AddLast(2);
+            data.AddLast(1);
+
+            foreach (int num in data)
+            {
+                Console.Write(num + " ");
+            }
+
+            data.AddFirst(0);
+            Console.Write("\n");
+
+            foreach (int num in data)
+            {
+                
+                Console.Write(num + " ");
+            }
+
+            LinkedListNode<int> zeronode = data.Find(0);
+
+            if (zeronode != null)
+            {
+                data.AddAfter(zeronode, 99);
+            }
+
+            Console.Write("\n");
+            foreach (int num in data)
+            {
+                Console.Write(num + " ");
+            }
+
+
+            LinkedListNode<int> nodetoremove1 = data.Find(0);
+
+            if (nodetoremove1 != null)
+            {
+                Console.Write("\n");
+                Console.WriteLine("Data removed: " + nodetoremove1.Value);
+                data.Remove(nodetoremove1);                
+            }
+
+            foreach (int num in data)
+            {
+                Console.Write(num + " ");
+            }
+
+            LinkedListNode<int> nodetoremove2 = data.Find(1);
+
+            if (nodetoremove1 != null)
+            {
+                Console.Write("\n");
+                Console.WriteLine("Data removed: " + nodetoremove2.Value);
+                data.Remove(nodetoremove2);
+            }
+
+            foreach (int num in data)
+            {
+                Console.Write(num + " ");
+            }
+
+            LinkedListNode<int> nodetoremove3 = data.Find(4);
+
+            if (nodetoremove1 != null)
+            {
+                Console.Write("\n");
+                Console.WriteLine("Data removed: " + nodetoremove3.Value);
+                data.Remove(nodetoremove3);
+            }
+
+            foreach (int num in data)
+            {
+                Console.Write(num + " ");
+            }
+
+            Console.Write("\n");
+
+            if (data.Contains(50) == true)
+            {
+                Console.WriteLine("Element found!");
+            }
+            else
+            {
+                Console.WriteLine("Not found!");
+            }
+
+            LinkedListNode<int> nodetoremove4 = data.Find(2);
+
+            if (nodetoremove1 != null)
+            {
+                Console.Write("\n");
+                Console.WriteLine("Data removed: " + nodetoremove4.Value);
+                data.Remove(nodetoremove4);
+            }
+
+            foreach (int num in data)
+            {
+                Console.Write(num + " ");
+            }
+
+            LinkedListNode<int> nodetoremove5 = data.Find(3);
+
+            if (nodetoremove1 != null)
+            {
+                Console.Write("\n");
+                Console.WriteLine("Data removed: " + nodetoremove5.Value);
+                data.Remove(nodetoremove5);
+            }
+
+            foreach (int num in data)
+            {
+                Console.Write(num + " ");
+            }
+
+            LinkedListNode<int> nodetoremove6 = data.Find(99);
+
+            if (nodetoremove1 != null)
+            {
+                Console.Write("\n");
+                Console.WriteLine("Data removed: " + nodetoremove6.Value);
+                data.Remove(nodetoremove6);
+            }
+
+            foreach (int num in data)
+            {
+                Console.Write(num + " ");
+            }
+
+
+
+            Console.ReadKey();
